@@ -4,7 +4,7 @@ tags:
   - "computational-optics"
   - "computer-vision"
   - "deep-learning"
-date: 2026-12-10
+date: 2026-08-13
 venue: "Arxiv Preprint"
 authors:
   - "Hisham Hanif"
