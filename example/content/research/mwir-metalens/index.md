@@ -6,7 +6,7 @@ tags:
   - "computer-vision"
   - "deep-learning"
 date: 2026-10-21
-venue: "Arxiv Preprint"
+venue: "Under Review"
 authors:
   - "Rose Johnson"
   - name: "Debabrata Mandal"

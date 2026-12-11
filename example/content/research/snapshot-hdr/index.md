@@ -7,7 +7,7 @@ tags:
   - "computer-vision"
   - "deep-learning"
 date: 2026-11-20
-venue: "Research Square Preprint"
+venue: "Under Review"
 authors:
   - name: "Praneeth Chakravarthula"
     url: "https://www.cs.unc.edu/~cpk/"
