@@ -19,7 +19,7 @@ selected: true
 cover: "./preview.png"
 links:
   - name: "arxiv"
-    url: "coming-soon"
+    url: "https://arxiv.org/abs/2612.17876"
 priority: 7
 ---
 
